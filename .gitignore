@@ -218,3 +218,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# =========================================
+# --- Spécifique SignAI ---
+# =========================================
+
+# Token Kaggle : ne JAMAIS le commiter (c'est un mot de passe)
+kaggle.json
+.kaggle/
+
+# Données brutes : trop lourdes pour GitHub (> 1 Go, ~87 000 images).
+# Chacun les télécharge directement dans Colab depuis Kaggle.
+data/
+*.zip
+asl_alphabet_train/
+asl_alphabet_test/
