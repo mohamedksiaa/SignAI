@@ -233,3 +233,5 @@ data/
 *.zip
 asl_alphabet_train/
 asl_alphabet_test/
+# Nos propres captures webcam : trop lourdes -> on les partage via Google Drive
+mes_images/
