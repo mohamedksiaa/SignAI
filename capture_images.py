@@ -7,7 +7,7 @@ import time
 import cv2
 
 # --- Paramètres ---
-PRENOM = "mohamed"        # ⚠️ chaque membre met SON prénom (évite d'écraser les images des autres)
+PRENOM = input("Ton prénom : ").strip().lower()        # ⚠️ chaque membre met SON prénom (évite d'écraser les images des autres)
 DOSSIER = "mes_images"    # dossier où seront rangées les images
 TAILLE_ZONE = 300         # même carré que dans test_modele_webcam.py
 MIROIR_MODELE = True      # même valeur que dans test_modele_webcam.py
