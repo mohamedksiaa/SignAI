@@ -1,5 +1,5 @@
 # test_modele_webcam.py
-# But : tester le modèle entraîné en direct avec la webcam (avant de faire l'interface Streamlit)
+# But : tester le modèle entraîné en direct avec la webcam (avant de faire l'interface Tkinter)
 # Version "stable" : on ne croit plus une seule image, on fait un VOTE sur les dernières images.
 
 import json
